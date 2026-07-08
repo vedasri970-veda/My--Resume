@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <title>Professional Resume</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            background:linear-gradient(135deg,#EAF4FF,#D6E9FF);
+            font-family:'Poppins',sans-serif;
+            padding:40px;
+            color:#333;
+        }
+
+        .resume{
+            width:900px;
+            margin:auto;
+            background:white;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 10px 30px rgba(0,0,0,0.15);
+            transition:0.3s;
+        }
+
+        .resume:hover{
+            transform:scale(1.01);
+        }
+
+        /* Header */
+
+        .header{
+            background:#0F4C81;
+            color:white;
+            text-align:center;
+            padding:35px;
+        }
+
+        .header h1{
+            font-size:38px;
+            letter-spacing:1px;
+        }
+
+        .header h3{
+            font-weight:400;
+            margin-top:8px;
+        }
+
+        /* Contact */
+
+        .contact{
+            display:flex;
+            justify-content:space-around;
+            flex-wrap:wrap;
+            background:#F7F9FC;
+            padding:18px;
+            border-bottom:1px solid #ddd;
+        }
+
+        .contact p{
+            margin:8px;
+            font-size:15px;
+        }
+
+        .contact a{
+            color:#0F4C81;
+            text-decoration:none;
+            font-weight:500;
+        }
+
+        .contact a:hover{
+            text-decoration:underline;
+        }
+
+        .content{
+            padding:35px;
+        }
+
+        section{
+            margin-bottom:35px;
+        }
+
+        h2{
+            color:#0F4C81;
+            border-left:6px solid #0F4C81;
+            padding-left:12px;
+            margin-bottom:15px;
+        }
+
+        p{
+            line-height:1.8;
+        }
+
+        ul{
+            padding-left:25px;
+            line-height:1.8;
+        }
+
+        /* Education Table */
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:10px;
+        }
+
+        th{
+            background:#0F4C81;
+            color:white;
+            padding:12px;
+        }
+
+        td{
+            padding:12px;
+            text-align:center;
+        }
+
+        tr:nth-child(even){
+            background:#F5F5F5;
+        }
+
+        table,th,td{
+            border:1px solid #ccc;
+        }
+
+        /* Skills */
+
+        .skills{
+            display:flex;
+            justify-content:space-between;
+            gap:50px;
+        }
+
+        .skill-box{
+            width:48%;
+        }
+
+        .skill-box h3{
+            color:#444;
+            margin-bottom:10px;
+        }
+
+        /* Footer */
+
+        .footer{
+            background:#F7F7F7;
+            text-align:center;
+            padding:15px;
+            font-size:14px;
+            color:#666;
+        }
+
+        @media(max-width:950px){
+
+            .resume{
+                width:100%;
+            }
+
+            .skills{
+                flex-direction:column;
+            }
+
+            .skill-box{
+                width:100%;
+            }
+
+            .contact{
+                flex-direction:column;
+                align-items:center;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="resume">
+
+    <div class="header">
+
+        <h1>VEDASRI KARELLA</h1>
+
+        <h3>Aspiring Data Analyst</h3>
+
+    </div>
+
+    <div class="contact">
+
+        <p>📧 vedasri970@gmail.com</p>
+
+        <p>📱 +91 6301770490</p>
+
+        <p>
+            🔗
+            <a href="https://www.linkedin.com/in/veda-sri-karella-0b1a3a341" target="_blank">
+                LinkedIn Profile
+            </a>
+        </p>
+
+    </div>
+
+    <div class="content">
+
+        <section>
+
+            <h2>Career Objective</h2>
+
+            <p>
+                Motivated and detail-oriented Computer Science student with a strong
+                interest in Data Analytics. Passionate about solving real-world
+                problems using SQL, Python, Power BI, and HTML while continuously
+                improving technical and analytical skills. Seeking an opportunity
+                to contribute, learn, and grow in a dynamic organization.
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Projects</h2>
+
+            <ul>
+
+                <li><strong>Professional Resume Website</strong> – Designed and developed a responsive resume using HTML and CSS.</li>
+
+                
+
+            </ul>
+
+        </section>
+
+        <section>
+
+            <h2>Education</h2>
+
+            <table>
+
+                <tr>
+
+                    <th>Qualification</th>
+
+                    <th>Institution</th>
+
+                    <th>Year</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>B.Tech</td>
+
+                    <td>Sasi Institute of Technology and Engineering</td>
+
+                    <td>2028</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Intermediate</td>
+
+                    <td>Narayana Junior College</td>
+
+                    <td>2024</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>SSC</td>
+
+                    <td>ZPH High School</td>
+
+                    <td>2022</td>
+
+                </tr>
+
+            </table>
+
+        </section>
+
+        <section>
+
+            <h2>Skills</h2>
+
+            <div class="skills">
+
+                <div class="skill-box">
+
+                    <h3>Technical Skills</h3>
+
+                    <ul>
+
+                        <li>HTML</li>
+
+                        <li>CSS</li>
+
+                        <li>JavaScript</li>
+
+                        <li>Python</li>
+
+                        <li>SQL</li>
+
+                        <li>Power BI</li>
+
+                    </ul>
+
+                </div>
+
+                <div class="skill-box">
+
+                    <h3>Soft Skills</h3>
+
+                    <ul>
+
+                        <li>Communication</li>
+
+                        <li>Teamwork</li>
+
+                        <li>Problem Solving</li>
+
+                        <li>Critical Thinking</li>
+
+                        <li>Time Management</li>
+
+                        <li>Adaptability</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <div class="footer">
+
+        © 2026 Vedasri Karella | Designed using HTML & CSS
+
+    </div>
+
+</div>
+
+</body>
+</html>
